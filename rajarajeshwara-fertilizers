@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rajarajeshwara Fertilizer Shop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5fdf5;
+}
+
+header{
+background:#1b5e20;
+color:white;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+font-weight:600;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:70px 8%;
+background:linear-gradient(to right,#1b5e20,#43a047);
+color:white;
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+line-height:32px;
+}
+
+.hero img{
+width:320px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+button{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+background:white;
+color:#1b5e20;
+font-size:18px;
+font-weight:bold;
+border-radius:30px;
+cursor:pointer;
+}
+
+.section{
+padding:70px 8%;
+}
+
+.title{
+text-align:center;
+font-size:35px;
+color:#1b5e20;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.card img{
+width:90px;
+margin-bottom:15px;
+}
+
+.card h3{
+color:#1b5e20;
+margin-bottom:10px;
+}
+
+.contact{
+background:#1b5e20;
+color:white;
+padding:60px;
+border-radius:15px;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+.contact p{
+font-size:18px;
+margin:10px 0;
+}
+
+footer{
+background:#0d3b12;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>🌾 Rajarajeshwara Fertilizer Shop</h2>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Rajarajeshwara Fertilizer Shop</h1>
+
+<p>
+
+Your Trusted Agricultural Partner in Bhupalpally.
+
+Providing High Quality Fertilizers, Pesticides,
+Seeds, Cotton, Paddy, Mirchi Products,
+Micronutrients and Crop Protection Solutions.
+
+</p>
+
+<button>Contact Now</button>
+
+</div>
+
+<img src="images/owner.jpg" alt="Owner">
+
+</section>
+
+<section class="section">
+
+<h2 class="title">Our Products</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌾 Paddy Fertilizers</h3>
+Premium nutrients for high yield.
+</div>
+
+<div class="card">
+<h3>🌱 Cotton Products</h3>
+Complete crop protection.
+</div>
+
+<div class="card">
+<h3>🌶 Mirchi Care</h3>
+Best pesticides and fungicides.
+</div>
+
+<div class="card">
+<h3>🌿 Seeds & Micronutrients</h3>
+Healthy crop growth.
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="contact">
+
+<h2>Contact Information</h2>
+
+<p><b>Owner :</b> Bandari Venkatesh</p>
+
+<p><b>Business :</b> Rajarajeshwara Fertilizer Shop</p>
+
+<p><b>Email :</b> venkatbandari2261@gmail.com</p>
+
+<p><b>Phone :</b> +91 7893592776</p>
+
+<p><b>Location :</b> Bhupalpally, Jayashankar Bhupalpally, Telangana - 506169</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Rajarajeshwara Fertilizer Shop |
+Designed by Bandari Venkatesh
+
+</footer>
+
+</body>
+</html>
